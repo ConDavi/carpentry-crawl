@@ -9,5 +9,6 @@ else
   echo "You cleared the rocks and a new level appears!"
   cp -r "$ASSETS/L$NXT/" "./L$NXT"
   cp "$ASSETS/.gameroot" "./L$NXT"
+  mkdir "./L$NXT/bucket"
 fi
 
