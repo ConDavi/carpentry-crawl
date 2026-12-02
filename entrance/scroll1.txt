@@ -1,0 +1,15 @@
+    ______________________________
+ / \                             \.
+|   |   LEVEL 1                  |.
+ \_ |                            |.
+    |   Welcome! You opened the  |.
+    |   directory. To progress   |.
+    |   run the "check.sh" file  |.
+    |                            |.
+    |   use the command          |.
+    |                            |.
+    |   `bash check.sh`          |.
+    |                            |.
+    |   _________________________|___
+    |  /                            /.
+    \_/dc__________________________/.

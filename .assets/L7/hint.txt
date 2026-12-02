@@ -1,0 +1,2 @@
+use the "-a" flag to list "all files"
+hidden files/dir start with a period like "./.filename"

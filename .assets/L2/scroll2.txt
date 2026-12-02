@@ -1,0 +1,14 @@
+    ______________________________
+ / \                             \.
+|   |   LEVEL 2                  |.
+ \_ |                            |.
+    |   It looks like there      |.
+    |   are 2 rocks in the way.  |.
+    |                            |.
+    |   Get rid of them and      |.
+    |   run `bash check2.sh`     |.
+    |   to continue!             |.
+    |                            |.
+    |   _________________________|___
+    |  /                            /.
+    \_/dc__________________________/.

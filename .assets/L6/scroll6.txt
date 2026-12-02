@@ -1,0 +1,13 @@
+    ______________________________
+ / \                             \.
+|   |   LEVEL 6                  |.
+ \_ |                            |.
+    |   A farmer need your help  |.
+    |   counting up his chickens |.
+    |   Count them and put in    |.
+    |   the total in the total   |.
+    |   file.                    |.
+    |                            |.
+    |   _________________________|___
+    |  /                            /.
+    \_/dc__________________________/.

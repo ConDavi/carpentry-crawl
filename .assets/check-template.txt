@@ -1,0 +1,8 @@
+ROOT="$(cat ./.gameroot)"
+ASSETS="$ROOT/.assets"
+LVL=
+NXT=$(($LVL+1))
+
+cp -r "$ASSETS/L$NXT/" "./L$NXT"
+cp "$ASSETS/.gameroot" "./L$NXT"
+

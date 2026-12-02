@@ -1,0 +1,15 @@
+    ______________________________
+ / \                             \.
+|   |   LEVEL 4                  |.
+ \_ |                            |.
+    |   You continue until a     |.
+    |   man stops you. He has a  |.
+    |   bag of clothes and he    |.
+    |   wants them to be blue    |.
+    |                            |.
+    |   Can you look at his      |.
+    |   clothes and edit them    |.
+    |   all to be blue?          |.
+    |   _________________________|___
+    |  /                            /.
+    \_/dc__________________________/.

@@ -1,0 +1,3 @@
+use "cd" to move around directories
+remember ".." goes up a directory
+use `cp /origin/path /destination/path` to copy a file

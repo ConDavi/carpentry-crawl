@@ -1,0 +1,15 @@
+    ______________________________
+ / \                             \.
+|   |   LEVEL 3                  |.
+ \_ |                            |.
+    |   A hungry cow appeared!   |.
+    |   Give him some food and   |.
+    |   put it in the bucket to  |.
+    |   get him to move.         |.
+    |                            |.
+    |   Don't forget to check    |.
+    |   with `bash check3.sh`    |.
+    |                            |.
+    |   _________________________|___
+    |  /                            /.
+    \_/dc__________________________/.

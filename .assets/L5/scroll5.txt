@@ -1,0 +1,12 @@
+    ______________________________
+ / \                             \.
+|   |   LEVEL 5                  |.
+ \_ |                            |.
+    |   A key is hiding in the   |.
+    |   maze. Find it and bring  |.
+    |   it back to unlock the    |.
+    |   next level!              |.
+    |                            |.
+    |   _________________________|___
+    |  /                            /.
+    \_/dc__________________________/.

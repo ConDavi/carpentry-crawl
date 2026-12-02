@@ -1,0 +1,2 @@
+you can edit a file with 'nano'
+make sure to save the output with ctrl+O and that all the clothes are blue!
