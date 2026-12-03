@@ -8,7 +8,6 @@ ESTIMATE="$(cut -f 2 -d " " total)"
 if [[ $NCHICKENS -eq $ESTIMATE ]]; then
   echo "CORRECT! Final level awaits!"
   cp -r "$ASSETS/L$NXT/" "./L$NXT"
-  cp "$ASSETS/.gameroot" "./L$NXT"
 elif [[ $NCHICKENS -gt $ESTIMATE ]]; then
   echo "Too low! Try again"
 else

@@ -8,7 +8,7 @@
     |                            |.
     |   use the command          |.
     |                            |.
-    |   `bash check.sh`          |.
+    |   `bash check1.sh`         |.
     |                            |.
     |   _________________________|___
     |  /                            /.

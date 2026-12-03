@@ -7,7 +7,7 @@ if [[ -f key ]]; then
     echo "You found it! Continue on"
     cp -r "$ASSETS/L$NXT/" "./L$NXT"
     cp "$ASSETS/.gameroot" "./L$NXT"
-    mkdir "./L$NXT/coup"
+    mkdir -p "./L$NXT/coup"
     while IFS= read -r line; do
       cp "./L$NXT/.chicken" "./L$NXT/coup/$line"
     done < "./L$NXT/.names"
