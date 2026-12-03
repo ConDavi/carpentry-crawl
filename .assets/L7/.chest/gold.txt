@@ -1,3 +1,5 @@
+GOLD!
+
 Just kidding, it's a reference sheet
 
 === NAVIGATING ===
@@ -22,8 +24,3 @@ cat  | get file contents
 find | search for matching files `find . -type f`
 wc   | count the lines, words, or characters in stdinput `wc -f`
 less | get some scrollable contents
-
-
-
-
-

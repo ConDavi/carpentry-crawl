@@ -4,10 +4,12 @@
  \_ |                            |.
     |   A farmer need your help  |.
     |   counting up his chickens |.
-    |   Count them with a bash   |.
-    |   command and put your     |.
-    |   total in the total       |.
-    |   file.                    |.
+    |   in his chicken coup      |.
+    |                            |.
+    |   Combine two commands     |.
+    |   with a pipe to get a     |.
+    |   total. Edit the total    |.
+    |   file with your answer.   |.
     |                            |.
     |   _________________________|___
     |  /                            /.

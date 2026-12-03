@@ -1,1 +1,2 @@
-use the `find . -type f` command and it pipe it with the `wc -l ` command!
+use the `find ./coup -type f` command to count files
+and it pipe it `|` with the `wc -l ` command to count its output!
